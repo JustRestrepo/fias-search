@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build_v5_1/work/
+dist/
+exe_test/
+csv_sources/
+inputs/
+instruction_work*/
+instruction_qa*/
+*.tmp.xlsx
